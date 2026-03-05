@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+xgboost
+mlflow
+matplotlib
+seaborn
+ucimlrepo
+notebook
